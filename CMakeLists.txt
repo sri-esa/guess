@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.15)
+project(NumberGuessGame)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_EXE_LINKER_FLAGS "-mconsole -static-libgcc -static-libstdc++")
+find_package(Crow CONFIG REQUIRED)
+add_executable(NumberGuessGame main.cpp)
+target_link_libraries(NumberGuessGame PRIVATE Crow::Crow ws2_32 wsock32)

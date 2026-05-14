@@ -1,0 +1,3 @@
+C:/GuessGame/build/CMakeFiles/NumberGuessGame.dir
+C:/GuessGame/build/CMakeFiles/edit_cache.dir
+C:/GuessGame/build/CMakeFiles/rebuild_cache.dir

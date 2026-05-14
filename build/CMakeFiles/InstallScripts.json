@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/GuessGame/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
